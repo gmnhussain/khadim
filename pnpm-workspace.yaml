@@ -116,6 +116,6 @@ catalog:
   # Vitest 5 runs on Vite and declares it a required peer; listed here so its version is chosen
   # in this file, not by peer resolution. 8.3.7 is the first 8.3 release with the fix for
   # GHSA-p4f5-76q4-ffq7; it is inside the release-age window, so it has an exclusion above.
-  vite: ^8.3.7
+  vite: ^8.3.8
   vitest: ^5.1.0
   zod: ^4.6.7
