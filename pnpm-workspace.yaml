@@ -98,7 +98,7 @@ catalog:
   "@commitlint/config-conventional": ^21.2.4
   "@eslint/js": ^10.0.1
   # Node.js 24 types match the runtime in .nvmrc; Node 26 is a separate change (phase-1 plan).
-  "@types/node": ^24.19.2
+  "@types/node": ^26.6.6
   "@vitest/coverage-v8": ^5.1.0
   dependency-cruiser: ^18.7.2
   eslint: ^10.14.0
